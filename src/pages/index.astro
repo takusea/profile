@@ -2,11 +2,13 @@
 import { Font, Image } from "astro:assets";
 import avatarImage from "@/assets/avatar.png";
 import logoImage from "@/assets/logo.png";
+import mointoThumbnail from "@/assets/mointo.gif";
 import AccountCard from "@/components/home/AccountCard";
 import WorkCard from "@/components/home/WorkCard";
 import {
 	animation,
 	blog,
+  mointo,
 	mustClipper,
 	other,
 	sns,
@@ -79,6 +81,13 @@ const url = "https://takusea.com";
 				tags={["Dev"]}
 				description="備忘録や雑記用のブログサイトづくり"
 				links={blog}
+			/>
+			<WorkCard
+				title="MOINTO"
+        thumbnail={mointoThumbnail}
+				tags={["Dev"]}
+				description="お絵かきから動かすまでを完結できる、アニメーションペイントアプリ"
+				links={mointo}
 			/>
 			<WorkCard
 				title="MUSTCLIPPER"

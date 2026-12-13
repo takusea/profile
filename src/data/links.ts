@@ -1,6 +1,7 @@
 import iconBlog from "@/assets/icon_blog.png";
 import iconBluesky from "@/assets/icon_bluesky.png";
 import iconGithub from "@/assets/icon_github.png";
+import iconMointo from "@/assets/icon_mointo.png";
 import iconMustclipper from "@/assets/icon_mustclipper.png";
 import iconNiconico from "@/assets/icon_niconico.png";
 import iconPixiv from "@/assets/icon_pixiv.png";
@@ -58,6 +59,15 @@ export const blog: Link[] = [
 		href: "https://blog.takusea.com",
 		name: "Blog",
 		icon: iconBlog,
+		color: "#000000",
+	},
+];
+
+export const mointo: Link[] = [
+	{
+		href: "https://mointo.takusea.com",
+		name: "Website",
+		icon: iconMointo,
 		color: "#000000",
 	},
 ];
