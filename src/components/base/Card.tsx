@@ -1,4 +1,4 @@
-import type { JSX } from "solid-js/jsx-runtime";
+import type { JSX } from "@solidjs/web";
 import borderImage from "@/assets/border_card.png";
 
 type Props = {
