@@ -22,8 +22,10 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
 		"@types/node": "^26",
+		"cf": "^1.1.0",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^7.0.2",
-		"vite": "^8.4.2"
+		"vite": "^8.4.2",
+		"wrangler": "^4.174.0"
 	}
 }
